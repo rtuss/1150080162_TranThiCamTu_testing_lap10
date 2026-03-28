@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-24T22:10:11 GMT+07:00" name="Surefire suite" finished-at="2026-03-24T22:10:26 GMT+07:00" duration-ms="14922">
+    <groups>
+    </groups>
+    <test started-at="2026-03-24T22:10:11 GMT+07:00" name="Surefire test" finished-at="2026-03-24T22:10:26 GMT+07:00" duration-ms="14922">
+      <class name="com.example.PerformanceTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.example.PerformanceTest@589b3632]" started-at="2026-03-24T22:10:11 GMT+07:00" name="setup" finished-at="2026-03-24T22:10:12 GMT+07:00" duration-ms="723" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testPerformanceMonitoring()[pri:0, instance:com.example.PerformanceTest@589b3632]" started-at="2026-03-24T22:10:12 GMT+07:00" name="testPerformanceMonitoring" finished-at="2026-03-24T22:10:21 GMT+07:00" duration-ms="9195" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPerformanceMonitoring -->
+        <test-method signature="testSLA(java.lang.String,java.lang.String,int)[pri:0, instance:com.example.PerformanceTest@589b3632]" started-at="2026-03-24T22:10:21 GMT+07:00" name="testSLA" data-provider="apiSLA" finished-at="2026-03-24T22:10:22 GMT+07:00" duration-ms="1364" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[GET]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[/api/users?page=1]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[2000]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSLA -->
+        <test-method signature="testSLA(java.lang.String,java.lang.String,int)[pri:0, instance:com.example.PerformanceTest@589b3632]" started-at="2026-03-24T22:10:22 GMT+07:00" name="testSLA" data-provider="apiSLA" finished-at="2026-03-24T22:10:24 GMT+07:00" duration-ms="1138" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[GET]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[/api/users/2]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[1500]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSLA -->
+        <test-method signature="testSLA(java.lang.String,java.lang.String,int)[pri:0, instance:com.example.PerformanceTest@589b3632]" started-at="2026-03-24T22:10:24 GMT+07:00" name="testSLA" data-provider="apiSLA" finished-at="2026-03-24T22:10:24 GMT+07:00" duration-ms="919" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[POST]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[/api/users]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[3000]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSLA -->
+        <test-method signature="testSLA(java.lang.String,java.lang.String,int)[pri:0, instance:com.example.PerformanceTest@589b3632]" started-at="2026-03-24T22:10:24 GMT+07:00" name="testSLA" data-provider="apiSLA" finished-at="2026-03-24T22:10:25 GMT+07:00" duration-ms="703" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[POST]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[/api/login]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[2000]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSLA -->
+        <test-method signature="testSLA(java.lang.String,java.lang.String,int)[pri:0, instance:com.example.PerformanceTest@589b3632]" started-at="2026-03-24T22:10:25 GMT+07:00" name="testSLA" data-provider="apiSLA" finished-at="2026-03-24T22:10:26 GMT+07:00" duration-ms="829" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[DELETE]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[/api/users/2]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[1000]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSLA -->
+      </class> <!-- com.example.PerformanceTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>

@@ -1,0 +1,8 @@
+com\example\AuthTest.class
+com\example\base\ApiBaseTest.class
+com\example\PostUserTest.class
+com\example\model\UserResponse.class
+com\example\AppTest.class
+com\example\GetUserTest.class
+com\example\model\CreateUserRequest.class
+com\example\SchemaTest.class
